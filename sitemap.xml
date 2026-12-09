@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Replace https://artisansprojects.co.za with your registered live domain before deploying -->
+  <url>
+    <loc>https://artisansprojects.co.za/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/white-gloss-kitchen-fluted-oak-island-mahikeng.jpg</image:loc>
+      <image:title>White High-Gloss Fitted Kitchen with Fluted Oak Island — Mahikeng</image:title>
+      <image:geo_location>Mahikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/dove-grey-modern-kitchen-fluted-island-mahikeng.jpg</image:loc>
+      <image:title>Dove-Grey Modern Fitted Kitchen with Waterfall Quartz Island — Mahikeng</image:title>
+      <image:geo_location>Mahikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/high-gloss-grey-kitchen-led-towers-mmabatho.jpg</image:loc>
+      <image:title>High-Gloss Grey Kitchen with Twin LED Shelving Towers — Mmabatho</image:title>
+      <image:geo_location>Mmabatho, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/anthracite-gloss-pantry-gas-island-kitchen-mahikeng.jpg</image:loc>
+      <image:title>Anthracite High-Gloss Pantry and Gas Island Kitchen — Mahikeng</image:title>
+      <image:geo_location>Mahikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/two-tone-charcoal-kitchen-recessed-led-ceiling-north-west.jpg</image:loc>
+      <image:title>Two-Tone Charcoal and Light Grey Kitchen with Recessed LED — North West</image:title>
+      <image:geo_location>Mafikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/fluted-wood-wet-bar-kitchenette-quartz-mafikeng.jpg</image:loc>
+      <image:title>Fluted Wood Slat Wet Bar and Kitchenette with Quartz Peninsula — Mafikeng</image:title>
+      <image:geo_location>Mafikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/grey-gloss-galley-kitchen-gas-hob-mafikeng.jpg</image:loc>
+      <image:title>Storm-Grey High-Gloss Galley Kitchen with Gas Hob — Mafikeng</image:title>
+      <image:geo_location>Mafikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/smoked-glass-display-kitchen-server-nook-mahikeng.jpg</image:loc>
+      <image:title>Smoked Glass Display Cabinets and Server Unit — Mahikeng</image:title>
+      <image:geo_location>Mahikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/charcoal-fluted-tv-wall-unit-amber-led-mahikeng.jpg</image:loc>
+      <image:title>Charcoal Fluted TV Wall Unit with Warm Amber LED Display Towers — Mahikeng</image:title>
+      <image:geo_location>Mahikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/oak-fluted-marble-backlit-tv-wall-unit-mafikeng.jpg</image:loc>
+      <image:title>Oak Fluted Wall Unit with Backlit Marble TV Panel — Mafikeng</image:title>
+      <image:geo_location>Mafikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/warm-oak-slat-floating-tv-stand-led-north-west.jpg</image:loc>
+      <image:title>Warm Oak Slat Floating TV Stand with Under-Cabinet LED — North West</image:title>
+      <image:geo_location>Mahikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/dark-fluted-marble-tv-feature-wall-mmabatho.jpg</image:loc>
+      <image:title>Dark Charcoal Fluted Feature Wall with Marble Panel — Mmabatho</image:title>
+      <image:geo_location>Mmabatho, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/high-gloss-grey-corner-built-in-wardrobe-dresser-mahikeng.jpg</image:loc>
+      <image:title>High-Gloss Grey L-Shaped Built-In Wardrobe and Dressing Table — Mahikeng</image:title>
+      <image:geo_location>Mahikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/white-tufted-wingback-dining-suite-mmabatho.jpg</image:loc>
+      <image:title>White Button-Tufted 6-Seater Dining Room Suite — Mmabatho</image:title>
+      <image:geo_location>Mmabatho, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/grey-tufted-velvet-dining-suite-mahikeng.jpg</image:loc>
+      <image:title>Grey Velvet Button-Tufted Dining Chairs and Pedestal Table — Mahikeng</image:title>
+      <image:geo_location>Mahikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/royal-blue-tufted-dining-table-set-mafikeng.jpg</image:loc>
+      <image:title>Royal Blue Velvet Tufted Dining Set with High-Gloss Table — Mafikeng</image:title>
+      <image:geo_location>Mafikeng, North West, South Africa</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://artisansprojects.co.za/assets/images/cream-channel-upholstered-headboard-pedestals-mahikeng.jpg</image:loc>
+      <image:title>Tall Cream Channel-Tufted Headboard and Bedside Pedestals — Mahikeng</image:title>
+      <image:geo_location>Mahikeng, North West, South Africa</image:geo_location>
+    </image:image>
+  </url>
+</urlset>

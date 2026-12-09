@@ -1,0 +1,7 @@
+# Robots.txt for The Artisans Projects and Designs (Mahikeng / Mafikeng, North West)
+# Replace https://artisansprojects.co.za with your live domain before deploying.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://artisansprojects.co.za/sitemap.xml
